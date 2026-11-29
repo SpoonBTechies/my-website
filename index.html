@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Название страницы</title>
+	<link rel="stylesheet" href="style.css">
+	
+	<style>
+        #main-title { color: blue; }
+        .highlight { background: #ffffcc; }
+    </style>
+</head>
+<body>
+    <h1>Сайт Головченко Ярослава Александровича</h1>
+	<img src="me.png" alt="моя фотография" width="350" height="400"><br>
+	моя почта <ins>yaroslav.golova@yandex.ru</ins><br>
+	сайт вуза - <a href="https://nvsu.ru/" target="_blank">ссылка</a> <br>
+	мой ВУЗ - <a href="https://nvsu.ru/rus/inf/" target="_blank">о НВГУ</a> <br>
+	моя грунна - 3402<br>
+	моя будущая профессия - программист<br>
+	мои увлечения - коллекционирование необычных картин и образов<br>
+	
+	<div id="container" class="main" style="color: blue;" title="Контейнер" data-info="custom">
+    Содержимое с тегами
+	</div><br>
+	
+	Я <small>лечу</small>, лечу обратно,<br>
+	 <mark>Я хочу упасть назад</mark>,<br>
+	 Так на свете всё превратно:<br>
+	 Нынче <em>шах</em>, а завтра <strong>мат</strong>.<br>
+	
+<sub><em>Достоевский</em></sub><br>
+
+<table border="1">    
+    <tbody>
+        <tr>
+            <td colspan="5" >Ячейка 1</td>
+        </tr>
+        <tr>
+            <td rowspan="3">Ячейка 2</td>
+            <td>Ячейка 3</td>
+			<td rowspan="3">Ячейка 4</td>
+			<td>Ячейка 5</td>
+			<td>Ячейка 6</td>
+        </tr>
+		<tr>
+            <td rowspan="3">Ячейка 7</td>
+            <td rowspan="3">Ячейка 8</td>
+			<td>Ячейка 9</td>
+        </tr>
+        <tr>
+            <td>Ячейка 11</td>
+        </tr>
+		        <tr>
+            <td>Ячейка 15</td>
+            <td>Ячейка 16</td>
+			<td>Ячейка 17</td>
+        </tr>
+    </tbody>
+
+</table><br><br>
+
+<table border="1">
+  <tbody>
+    <tr>
+      <td colspan="8" bgcolor="#00e5cc">1</td>
+    </tr>
+
+    <tr>
+      <td rowspan="6" bgcolor="#fffde0">Ячейка 1</td>
+      <td colspan="6" bgcolor="#00e5cc">2</td>
+      <td rowspan="6" bgcolor="#fffde0">Ячейка 2</td>
+    </tr>
+
+    <tr>
+      <td rowspan="4" bgcolor="#fffde0">Ячейка 3</td>
+      <td colspan="4" bgcolor="#00e5cc">4</td>
+      <td rowspan="4" bgcolor="#fffde0">Ячейка 33</td>
+    </tr>
+
+    <tr>
+      <td rowspan="2" bgcolor="#fffde0">Ячейка 7</td>
+      <td bgcolor="red">Ячейка 8</td>
+      <td bgcolor="blue">Ячейка 9</td>
+      <td rowspan="2" bgcolor="#fffde0">Ячейка 10</td>
+    </tr>
+
+    <tr>
+      <td bgcolor="green">Ячейка 15</td>
+      <td bgcolor="yellow">Ячейка 16</td>      
+    </tr>
+
+    <tr>
+      <td colspan="4" bgcolor="#00e5cc">7</td>
+    </tr>
+
+    <tr>
+      <td colspan="6" bgcolor="#00e5cc">5</td>
+    </tr>
+
+    <tr>
+      <td colspan="8" bgcolor="#00e5cc">6</td>
+    </tr>
+  </tbody>
+</table>
+
+<br><br>
+ЗАО Птицефабрика №1<br><br>
+<form action="/order" method="post">
+<table>    
+    <tbody>
+        <tr>
+            <td>Фамилия</td>
+			<td><input type="text" name="secondname" ></td>
+        </tr>   
+        <tr>
+            <td>Имя</td>
+			<td><input type="text" name="firstname" ></td>
+        </tr>  
+        <tr>
+            <td>Отчество</td>
+			<td><input type="text" name="otchestvo" ></td>
+        </tr>  	
+        <tr>
+            <td>Пароль</td>
+			<td><input type="password" name="password" ></td>
+        </tr>  		
+        <tr>
+            <td>Email</td>
+			<td><input type="email" name="email" ></td>
+        </tr> 
+        <tr>
+            <td>Количество</td>
+			<td><input type="text" name="count" ></td>
+        </tr> 
+        <tr>
+            <td>Тип</td>
+			<td>
+			<select id="tip" name="tip">
+				<option value="chick">куриные</option>
+				<option value="smallchick">куропатка</option>
+				<option value="goose">гусь</option>
+			</select>
+			<select id="quality" name="quality">
+				<option value="good">отборные</option>
+				<option value="standard">обычные</option>
+				<option value="bad">остатки</option>
+			</select>
+			</td>
+			<tr>
+				<td>Доставка</td>
+				<td>
+				<input type="radio" id="mail" name="dilivery" value="mail">
+				<label for="mail">Почтой</label>
+				<input type="radio" id="digital" name="dilivery" value="digital">
+				<label for="digital">Электронно</label>
+				<input type="radio" id="courier" name="dilivery" value="courier">
+				<label for="courier">Курьером</label>
+				</td>
+            </tr> 
+        </tr> 	
+        <tr>
+            <td>Требуется накладная</td>
+			<td>
+				<input type="checkbox" id="nakladnaya" name="nakladnaya" checked>
+			</td>
+        </tr>	
+        <tr>
+            <td>Дополнительная Информация</td>
+			<td>
+				<textarea id="comments" name="comments"  rows="4" cols="40"></textarea>
+			</td>
+        </tr>	
+        <tr>
+            <td>Файл</td>
+			<td><input type="file" name="images" accept="image/*" multiple></td>
+        </tr> 		
+    </tbody>
+</table><br>    
+    <input type="submit" value="Заказать"> <input type="reset" value="Отменить">
+</form>
+<br>
+
+  <div id="content-block" class="page">
+    <h1 class="text-head1" id="main-title" style="letter-spacing: 2px;">Таблицы в HTML</h1>
+    <p class="fill2"><span class="fill1">Одним из наиболее мощных и широко применяемых в <span class="fill3">HTML</span> средств являются <span class="fill4">таблицы</span>.</span></p>
+    <p class="body2"><span class="body2s1">Понятие табличного представления данных не нуждается в дополнительном пояснении.</span> <span class="body2s2">В HTML таблицы используются не только традиционно, как метод представления данных но и как средство форматирования Web-страниц.</span></p>
+	<p class="body3">Создание простейших HTML-таблиц</p>
+	<p class="body4"><span class="body4s1">Описание</span> <span class="body4s2">таблиц должно</span> располагаться внутри раздела документа &lt;BODY&gt;.</p>
+	<p class="body5">Каждая <span class="body5s1">таблица</span> должна <span class="body5s2">начинатся</span> тэгом &ltTABLE&gt и завершатся тэгом &lt/TABLE&gt.</p>
+	<p class="body6"><span class="body6s1">Каждая</span> строка начинается тэгом &lt;TR&gt;(Table Row) и завершается тэгом &lt;/TR&gt;. <span class="body6s2">Отдельная</span> ячейка в строке обрамляется парой тэгов &lt;TD&gt; и &lt;/TD&gt; (Table Data) или &lt;TH&gt; и &lt;/TH&gt; (Table Header)</p>
+	<p class="body7">Таблица 1</p>
+	<p class="body8">Математические выражения</p>
+
+<p>
+<table border="2">
+  <tbody>
+    <tr>
+      <td class="t1s1k1">Поле1</td>
+	  <td class="t1s1k2">Поле2</td>
+	  <td class="t1s1k3">Поле3</td>
+	  <td class="t1s1k4">Поле4</td>
+	  <td class="t1s1k5">Поле5</td>
+    </tr>
+    <tr>
+      <td class="t1s2k1">(a+b)<sup>2</sup></td>
+	  <td class="t1s2k2">a<sup>2</sup>-b<sup>2</sup></td>
+	  <td class="t1s2k3">(a-b)<sup>3</sup></td>
+	  <td class="t1s2k4">A<sub>1</sub>+A<sub>2</sub>+...A<sub>i</sub></td>
+	  <td class="t1s2k5">y=x<sup>2</sup></td>
+    </tr>
+	
+  </tbody>
+</table>
+</p>
+  </div>
+
+</body>
+</html>

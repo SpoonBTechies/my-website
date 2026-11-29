@@ -1,0 +1,164 @@
+.text-head1 {
+  color: blue;
+  font-weight: bold; 
+  font-size: 2em;
+  text-align: center;  
+}
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  border: 1px solid #ccc; 
+
+}
+
+.fill1 {
+  background-color: aqua; 
+  font-size: 1.5em;   
+}
+
+.fill2 {
+  text-indent: 30px; 
+}
+
+.fill3 {
+    font-weight: bold; 
+}
+
+.fill4 {
+    font-style: italic;
+	font-family: "Times New Roman", Georgia, serif; 
+}
+
+.body2 {
+  font-size: 1.6em;   
+  text-align: right;  
+}
+
+.body2s1 {
+  background-color: yellow; 
+  text-decoration: underline;
+}
+
+
+.body2s2 {
+  background-color:  #ccc; 
+}
+
+.body3 {
+  font-size: 1.6em;   
+  color: purple;  
+  font-weight: bold;
+}
+.body4 {
+  font-size: 1.6em;  
+
+}
+.body4s1 {
+background-color: purple; 
+   font-style: italic;
+    font-weight: bold; 
+}
+.body4s2 {
+ text-decoration: underline;
+}
+.body5 {
+  font-size: 1.6em;
+ text-align: center;   
+}
+.body5s1 {
+text-decoration: underline;
+color: blue;
+}
+.body5s2 {
+  font-size: 40px;
+	font-family: "Times New Roman", Georgia, serif;   
+}
+.body6 {
+  font-size: 1.6em;
+ text-align: center;
+  background-color:  #ccc;  
+}
+.body6s1 {
+color: blue;
+font-style: italic;
+font-weight: bold;
+}
+.body6s2 {
+color: red;
+font-style: italic;
+font-weight: bold;
+}
+.body7 {
+  font-size: 1.4em;
+ text-align: right;
+ font-weight: bold;
+}
+.body8 {
+  font-size: 1.6em;
+ text-align: center;
+ font-weight: bold;
+    font-style: italic;
+	color: blue;
+	 text-decoration: line-through;
+	  font-family: "Great Vibes", serif;
+}
+
+td, th {
+padding-inline: 35px;
+font-size: 1.6em;
+}
+
+.t1s1k1 {
+font-style: italic;
+color: blue;
+ font-weight: bold;
+}
+.t1s1k2 {
+background-color:  black;  
+color: white;
+ font-weight: bold;
+}
+.t1s1k3 {
+background-color:  aqua;  
+color: blue;
+ font-weight: bold;
+}
+.t1s1k4 {
+background-color:  pink;  
+ font-weight: bold;
+ text-decoration: underline;
+ font-style: italic;
+ 
+}
+.t1s1k5 {
+background-color:  yellow;  
+ font-weight: bold;
+letter-spacing: 4px;
+}
+.t1s2k1 {
+ font-weight: bold;
+ color: blue;
+}
+.t1s2k2 {
+ font-weight: bold;
+  text-align: center;
+}
+.t1s2k3 {
+ font-weight: bold;
+  text-align: right;
+   color: blue;
+}
+.t1s2k4 {
+ font-weight: bold;
+   text-align: left;
+}
+.t1s2k5 {
+ font-weight: bold;
+    color: blue;
+}
+
+#content-block { 
+border: 2px solid #333; 
+}
